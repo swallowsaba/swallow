@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-10-31T21:27:26.980Z",
+  "updatedAt": "2026-11-30T00:01:48.353Z",
   "note": "ODPT が API 形式の提供を終了した事業者を GTFS から取り込んだもの。ダイヤ改正時のスナップショット。",
   "operators": [
     {
@@ -55,10 +55,10 @@
       "id": "KantoBus",
       "title": "関東バス",
       "dir": "KantoBus",
-      "generatedAt": "2026-10-31T21:27:26.405Z",
+      "generatedAt": "2026-11-30T00:01:47.551Z",
       "stopCount": 1329,
       "patternCount": 903,
-      "validFrom": "20261014",
+      "validFrom": "20261116",
       "license": "公共交通オープンデータ基本ライセンス",
       "attribution": "公共交通オープンデータセンター",
       "searchable": true
